@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "reviewed_utc_date": "2026-12-27",
+  "network": "TON mainnet",
+  "provenance": "Operator-provided successful read-only TON Verifier and TON Center HTTP responses; published by the project. Source registry status is distinct from token listing, endorsement or an independent security audit.",
+  "master": "EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H",
+  "code_hash_hex": "6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb",
+  "verifier": {
+    "request_url": "https://verifier.ton.org/api/v1/verification/status?code_hash=6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb",
+    "http_status": 200,
+    "response": {
+      "code_hash": "6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb",
+      "verified": true,
+      "status": "verified"
+    },
+    "public_reference": "https://verifier.ton.org/6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb"
+  },
+  "next_admin_get_method": {
+    "endpoint": "https://toncenter.com/api/v2/runGetMethod",
+    "method": "get_next_admin_address",
+    "ok": true,
+    "exit_code": 0,
+    "stack": [
+      [
+        "list",
+        {
+          "@type": "tvm.list",
+          "elements": []
+        }
+      ]
+    ],
+    "decoded_next_admin": null,
+    "masterchain_seqno": 114440663,
+    "block_root_hash": "VUvr6FiwaVADasmKXT8f4eybSLFSyL/u6XY3GyzOCw8=",
+    "block_file_hash": "Fz8PGtYL29tx96AEfaemq9y3C0wUqwi82n0e2pUBGjg=",
+    "last_transaction_lt": "116006257000003",
+    "last_transaction_hash": "VZmpGLgNsTUQ1xCyfepSToRtYDUN2ykrl8ohMnkQ9O8=",
+    "response_timestamp_utc": "2026-12-27T01:36:02+00:00"
+  },
+  "earlier_observation": "onchain-observation-2026-12-27.json",
+  "compiled_artifact_report": "contract-code-match-2026-12-27.md",
+  "independent_security_audit_confirmed": false,
+  "token_registry_approval_confirmed": false,
+  "final_snapshot_published": false
+}
