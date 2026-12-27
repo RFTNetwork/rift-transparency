@@ -2,6 +2,8 @@
 
 Review: 2026-12-27. Status: **MATCH — official compiled artifact vs. recorded mainnet code hash**. This report is project-maintained and is not an independent security audit or an explorer verification certificate.
 
+**Follow-up (2026-12-27):** An operator-run query of the official TON Verifier API returned HTTP 200, `verified: true`, `status: verified` for the exact matching code hash. TON Center also returned an empty next-admin value with exit code 0 at masterchain block 114440663. The last master transaction matched the earlier observation. See the [dated follow-up evidence](ton-verifier-status-2026-12-27.json). This is source-code registry verification, not an independent security audit or token listing approval. The initial artifact comparison below is preserved as a dated observation.
+
 ## Result
 
 The RFT Jetton master at `EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H` has a code hash recorded in the [dated TON API observation](onchain-observation-2026-12-27.json). We obtained the compiled Jetton v2.1 artifact from the official TON Minter repository at a pinned commit, decoded its Bag of Cells (BOC) and independently calculated its root cell representation hash using SHA-256, including each ordinary cell's references, depths and hashes. The calculated binary hash matches both the hash declared by TON Minter and the recorded mainnet RFT code hash.
@@ -15,7 +17,7 @@ The RFT Jetton master at `EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H` has 
 | Parsed cells / root depth | 24 / 9 |
 | Upstream compiled artifact match | PASS |
 | Recompilation of Tolk source by RIFT or a remote verifier | Not performed in this review |
-| Current TON Verifier registration status | Not retrieved; not asserted |
+| TON Verifier registration status in initial comparison | Not retrieved at that point; [follow-up verified](ton-verifier-status-2026-12-27.json) |
 
 ## Pinned upstream references
 
@@ -81,4 +83,4 @@ print('PASS: pinned compiled root hash matches dated RFT code hash:', h.hex())
 
 For current mainnet state, independently query [TON API](https://tonapi.io/v2/jettons/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H) and use TON Center's direct getter for `get_jetton_data` and `get_next_admin_address`. Check the exact address, code hash, supply and both administrator fields. These read operations do not require a wallet or payment.
 
-For official source registry status, consult [TON Verifier by code hash](https://verifier.ton.org/6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb), [its read-only status endpoint](https://verifier.ton.org/api/v1/verification/status?code_hash=6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb) and [Acton verification documentation](https://github.com/ton-blockchain/acton/blob/master/docs/content/docs/verify.mdx). Existing verified code can avoid duplicate publication or payment. The registry status was not accessible through the retrieval service in this review, and no new verifier registration or payment was made. Source verification and token registry listing are distinct from an independent security audit.
+For official source registry status, consult [TON Verifier by code hash](https://verifier.ton.org/6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb), [its read-only status endpoint](https://verifier.ton.org/api/v1/verification/status?code_hash=6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb) and [Acton verification documentation](https://github.com/ton-blockchain/acton/blob/master/docs/content/docs/verify.mdx). Existing verified code can avoid duplicate publication or payment. The registry status was not accessible through the retrieval service in the initial comparison (see dated follow-up above), and no new verifier registration or payment was made. Source verification and token registry listing are distinct from an independent security audit.
