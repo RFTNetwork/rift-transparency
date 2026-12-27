@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "network": "TON mainnet",
+  "reviewed_utc_date": "2026-12-27",
+  "provenance": "Project-published transcription of operator-run Phase 20 report; native proofs were not rerun or raw evidence inspected by the publisher. Not an independent audit or offline proof bundle.",
+  "status": "AUTHENTICATED_RFT_STATE_AND_REVOKE_LAST_TRANSACTION",
+  "official_checkpoint": {
+    "workchain": -1,
+    "shard": "-9223372036854775808",
+    "seqno": 46894135,
+    "root_hash": "MEjmmhLPlG68mbTPnKYcP/Sz/MiMQBV2OsASBOzBv58=",
+    "file_hash": "u9rAtFQ+kUFEnOs3w8Y7punMTiyQTXf1bRfkSs8dG+0="
+  },
+  "account_reference_block": {
+    "workchain": -1,
+    "shard": "-9223372036854775808",
+    "seqno": 114550222,
+    "root_hash": "Yb45G0Ae6ARz1hRuE1+kd2p60xTAPJz+DzYrR6Rq8xc=",
+    "file_hash": "I7IKC/Ke/R00rbtdoXIRtM4vFCbq905sgF3h9ZEWGYY="
+  },
+  "historical_target": {
+    "workchain": -1,
+    "shard": "-9223372036854775808",
+    "seqno": 104802858,
+    "root_hash": "FXguZt52CVk1cNxqc6GkBLYYGwX/3GpDU33Ob+VqJLI=",
+    "file_hash": "Ks5jLihB7sp4CpxdvZ2qP01Ux3wa6HUEfI0ULFmTtlw="
+  },
+  "historical_shard": {
+    "workchain": 0,
+    "shard": "-9223372036854775808",
+    "seqno": 109632354,
+    "root_hash": "gMpay5MkJx5a1NtOU//YAZ5RNj/uozidwcI+RmGlpMA=",
+    "file_hash": "hujU0gbPeLGJv6qARdmsjE8BzbJ5abHlul80GoTg1hM="
+  },
+  "reference_binary_sha256": "cddb97e7d54b9a93729e05daffbd94b8dfbc72ed3ba703a97aae944a983d381c",
+  "official_config_sha256": "60233365eb4e9ae06d9822f1e4546667ef79d6a5df75686c7cc87d4d7830be3d",
+  "reference_binary_size": 8620536,
+  "reference_release": "v2026.12",
+  "master_friendly": "EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H",
+  "decimals": 9,
+  "planned_community_pool_nano_rft": "700000000000000000",
+  "masterchain_path_verified_relative_to_official_checkpoint": true,
+  "account_proofs_verified": true,
+  "state_code_and_storage_verified": true,
+  "historical_transaction_inclusion_verified": true,
+  "historical_drop_admin_message_succeeded": true,
+  "master_last_transaction_matches_historical_revoke": true,
+  "reviewed_observations_match": true,
+  "native_exit_code": 0,
+  "native_timed_out": false,
+  "root_privileges_dropped": true,
+  "asset_sha256": {
+    "master-code.boc": "803853e2a8b4777016893a3ad9ee6cd777676fdd1737193eb85b92676bac7eba",
+    "master-data.boc": "2e83d8f5ada3400454a474331ad97495c4dc1ee2cdc4809c823fa7f5af404c34",
+    "wallet-code.boc": "bed77da66b4a029eaf517ec607f5e50937c50fa926a22b649a68449ccc9440fb",
+    "wallet-data.boc": "b220767589d4ebe3e24b1126cde159e0954a4dc7375074444429e84edf8e0127"
+  },
+  "historical_pre_state_verified": false,
+  "terminal_result_verified": false,
+  "independent_security_audit": false,
+  "escrow_or_liquidity_verified": false,
+  "final_snapshot_verified": false,
+  "release_ready": false,
+  "network_deploy_permitted": false,
+  "master": {
+    "total_supply_nano_rft": "1000000000000000000",
+    "admin_address": null,
+    "next_admin_address": null,
+    "mintable_derived_from_pinned_code": false,
+    "code_hash": "6bf8f48ca97d3fd9c8e553344efe7af030c322459e2ee2197a052162f1961bfb",
+    "data_hash": "0ddcf4bc3592f2379ee9ac8d9499cb8aa41d2db8ab804fc19edfdc52a86b0a9d",
+    "metadata_cell_hash": "460e018895bd83456df3603cbb4bc16bc86546adc9f96ecdf9c965710b1d73cc"
+  },
+  "treasury_wallet": {
+    "wallet": "0:d7708ee2ce55cf5755609b868e47994c069fb74e7dc6eef62c721fb0a8939d68",
+    "owner": "0:d7254a336010c294c4a24d23ed6b36f3f8674c80c0970046f6788dd8d1037003",
+    "minter": "0:3bd942030384448c6ca980c5a780a33f132fe596f77f1a9955635d323af03cd1",
+    "balance_nano_rft": "1000000000000000000",
+    "code_hash": "7bfa53bce90ce26cd368ec2989eba2bd15d286104742f0e04659f485a03012ba",
+    "data_hash": "7617672dfc6b52f00fb78a40d09e2c1f13fa0a65e03b6fe9db84ed968d803cbf",
+    "pinned_wallet_derivation_matches": true
+  },
+  "transaction": {
+    "account": "0:3bd942030384448c6ca980c5a780a33f132fe596f77f1a9955635d323af03cd1",
+    "lt": "116006257000003",
+    "hash": "5599a918b80db13510d710b27dea524e846d60350ddb292b97ca21327910f4ef"
+  },
+  "master_last_transaction": {
+    "lt": "116006257000003",
+    "hash": "5599a918b80db13510d710b27dea524e846d60350ddb292b97ca21327910f4ef"
+  },
+  "historical_message": {
+    "opcode": "0x7431f221",
+    "transaction_unix_time": 1794417995,
+    "compute_success": true,
+    "vm_exit_code": 0,
+    "action_success": true,
+    "action_result_code": 0,
+    "aborted": false,
+    "destroyed": false,
+    "sender": "0:d7254a336010c294c4a24d23ed6b36f3f8674c80c0970046f6788dd8d1037003",
+    "destination": "0:3bd942030384448c6ca980c5a780a33f132fe596f77f1a9955635d323af03cd1",
+    "query_id": "0",
+    "previous_transaction_lt": "116006070000029",
+    "previous_transaction_hash": "227958e0bb960aac3a06415395a70de5a237218b19880577f9d1f1a0ad512774",
+    "old_account_hash": "cbc077eebcb42bd870e7e801f9da3de42ae2523aec2ca469bce4c9b5be864a32",
+    "new_account_hash": "fdfc48ec170dfeb10e765bb048551e59181797332163d67ccdac1d6990bde85e",
+    "out_message_count": 0
+  },
+  "historical_transaction_utc": "2026-11-11T17:26:35+00:00",
+  "observed_supply_matches_planned_total": true,
+  "observed_treasury_matches_total_supply": true,
+  "observed_balance_covers_planned_pool": true,
+  "observed_admin_and_successor_empty": true
+}
