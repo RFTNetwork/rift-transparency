@@ -18,7 +18,7 @@ RIFT Network is an independent TON-based Telegram Mini App project with gaming, 
 | Masterchain block | 114403066 |
 | TON API recorded verification label | none |
 
-Following an operator-reported ownership revocation in TON Minter, the recorded TON Center direct getter `get_jetton_data` completed successfully (exit code 0) and returned a zero mintable flag, an empty admin value and the supply above. The later TON API response also reported `mintable: false`; an earlier indexer response reported true before the later observation. These are dated public-chain observations, not a proof of all possible contract behavior. The exact deployed master source match and an independent audit have not been established here.
+Following an operator-reported ownership revocation in TON Minter, the recorded TON Center direct getter `get_jetton_data` completed successfully (exit code 0) and returned a zero mintable flag, an empty admin value and the supply above. The later TON API response also reported `mintable: false`; an earlier indexer response reported true before the later observation. These are dated public-chain observations, not a proof of all possible contract behavior. **Update (27 December 2026):** The recorded RFT master code hash exactly matches the independently calculated root cell hash of the official TON Minter Jetton v2.1 compiled artifact. [Read the dated code-match report, pinned upstream source links and reproducible hash check](contract-code-match-2026-12-27.md). This is an artifact-to-recorded-hash match; a new source compilation, live verifier registry status and an independent security audit have not been established.
 
 **Reproduce the check:** [TON Minter](https://minter.ton.org/jetton/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H) · [TON Viewer](https://tonviewer.com/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H) · [TON API JSON](https://tonapi.io/v2/jettons/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H) · [Project transparency record](https://riftapp.click/transparency/#onchain-observation)
 
@@ -34,7 +34,7 @@ Compare the successful getter's supply, mintable indicator and administrator fie
 
 ## Preliminary community snapshot
 
-The project published a **PRELIMINARY aggregate-only report**, captured at **2026-12-26 21:39:55 UTC**. The report is available on the [official airdrop page](https://riftapp.click/airdrop/#preliminary-snapshot).
+The project published a **PRELIMINARY aggregate-only report**, captured at **2026-12-26 21:39:55 UTC**. The report is available on the [official airdrop page](https://riftapp.click/airdrop/#preliminary-snapshot) and as [machine-readable aggregate JSON](preliminary-snapshot-2026-12-26.json).
 
 | Report field | Value |
 | --- | --- |
