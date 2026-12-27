@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reviewed": "2026-12-27",
+  "network": "TON mainnet",
+  "provenance": "Project-published dated observation of public TON Center get_jetton_data output, TON API response and TON Minter screen; independently reproducible, not an external audit.",
+  "master": "EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H",
+  "master_raw": "0:3BD942030384448C6CA980C5A780A33F132FE596F77F1A9955635D323AF03CD1",
+  "name": "RIFT Network",
+  "symbol": "RFT",
+  "decimals": 9,
+  "raw_total_supply": "1000000000000000000",
+  "total_supply_rft": "1000000000",
+  "get_method": {
+    "method": "get_jetton_data",
+    "exit_code": 0,
+    "supply_hex": "0xde0b6b3a7640000",
+    "mintable_hex": "0x0",
+    "admin": null,
+    "masterchain_seqno": 114403066,
+    "block_root_hash": "CHWY/2ncvASXdlB0Sk1+qjEYtUdSLYPzIxSX19ihqP0=",
+    "last_transaction_lt": "116006257000003",
+    "last_transaction_hash": "VZmpGLgNsTUQ1xCyfepSToRtYDUN2ykrl8ohMnkQ9O8="
+  },
+  "tonapi": {
+    "mintable": false,
+    "total_supply": "1000000000000000000",
+    "verification": "none",
+    "holders_count": 1,
+    "code_hash": "a/j0jKl9P9nI5VM0Tv568DDDIkWeLuIZegUhYvGWG/s="
+  },
+  "earlier_indexer": {
+    "mintable": true,
+    "last_transaction_lt": "116006070000029"
+  },
+  "operator_reported_revoke": true,
+  "independent_security_audit_confirmed": false,
+  "contract_source_match_confirmed": false,
+  "community_funds_locked_confirmed": false,
+  "team_funds_locked_confirmed": false,
+  "references": {
+    "project": "https://riftapp.click/transparency/#onchain-observation",
+    "getter": "https://toncenter.com/api/v2/runGetMethod",
+    "tonapi": "https://tonapi.io/v2/jettons/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H",
+    "minter": "https://minter.ton.org/jetton/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H",
+    "explorer": "https://tonviewer.com/EQA72UIDA4REjGypgMWngKM_Ey_llvd_GplVY10yOvA80Z9H"
+  }
+}
