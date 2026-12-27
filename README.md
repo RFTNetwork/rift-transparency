@@ -72,3 +72,12 @@ The published plan targets a community allocation of 700 million RFT, with TGE p
 - X: https://x.com/RFT_Official
 
 The exact domain, Telegram handles, and master address distinguish this project from unrelated projects using RIFT or RFT names. This is a project-maintained public documentation repository; no private application source, user identities, tokens, credentials or database are published here.
+
+
+## Dated checkpoint-relative account-state evidence (27 December 2026)
+
+The operator reported a successful official TON lite-client proof run anchored to official init_block 46894135. At authenticated masterchain block 114550222, the reported RFT supply and treasury holding were each 1,000,000,000 RFT, with empty admin and successor and mintability derived false from matching code. The historical DropMinterAdmin transaction was included and reported successful. This is a dated first-party report, not a current balance, independent audit, locked escrow, liquidity, final snapshot or distribution proof. The raw account proofs were checked in memory; the published JSON is an operator-report transcription.
+
+- [Technical report and reproduction commands](https://github.com/RFTNetwork/rift-transparency/blob/d1c8bece45f0acc942bca4b1e658e2264525c84c/rft-account-state-2026-12-27.md)
+- [Machine-readable report](https://github.com/RFTNetwork/rift-transparency/blob/d1c8bece45f0acc942bca4b1e658e2264525c84c/rft-account-state-2026-12-27.json)
+- [Read-only reproduction ZIP](https://github.com/RFTNetwork/rift-transparency/blob/d1c8bece45f0acc942bca4b1e658e2264525c84c/rft-account-state-reproduction-2026-12-27.zip)
