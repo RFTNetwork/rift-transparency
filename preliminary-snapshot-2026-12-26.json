@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "status": "PRELIMINARY",
+  "as_of_utc": "2026-12-26T21:39:55.259724+00:00",
+  "algorithm_version": "alloc-v1.1",
+  "config_hash": "e835525ba0ac008281fda35640d2940c51735c779e31db8eb95cfc0ca1c2a534",
+  "planned_pool_rft": 700000000,
+  "accounts": 228,
+  "eligible_accounts": 11,
+  "cohort_minimum": 10
+}
